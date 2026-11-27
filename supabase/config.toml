@@ -1,0 +1,33 @@
+project_id = "votum"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+enabled = true
+site_url = "votumapp://"
+additional_redirect_urls = ["votumapp://", "http://localhost:8081"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+otp_length = 6
+otp_expiry = 600
+
+[functions.habit-designer]
+verify_jwt = true
+[functions.daily-coach]
+verify_jwt = true
+[functions.insight-analyst]
+verify_jwt = true
+[functions.nudge-engine]
+verify_jwt = true
+[functions.delete-account]
+verify_jwt = true
